@@ -21,7 +21,7 @@
 
           ARCH="${defaultDebianArch}"
           MINIMAL=false
-          VARIANT="bookworm"
+          VARIANT="trixie"
 
           # Parse arguments
           while [[ $# -gt 0 ]]; do
