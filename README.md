@@ -61,3 +61,7 @@ sudo machinectl shell adsbexchange
 ```
 
 Note that the image is an empty base system — it does not contain the feed client. After the guest boots, install feedclient as described in the Introduction; the stats poster is a separate installer (see the setup notes in the consuming repo).
+
+## Updating
+
+The feed + MLAT software inside the guest is installed/updated with the official upstream procedure (`feed-update.sh`), not by rebuilding this image. The full procedure and its trixie caveat are documented in the consuming repo's setup notes.
