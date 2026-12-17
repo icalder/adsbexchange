@@ -79,6 +79,7 @@
             echo "  sudo build-rootfs [arm64|amd64]  (default: ${defaultDebianArch})"
             echo ""
             echo "Note: To build arm64 on x86_64, ensure 'boot.binfmt.emulatedSystems = [ \"aarch64-linux\" ];' is in your NixOS config."
+            echo "      arm64 builds are not reliable on WSL (binfmt chroot fails); use the CI release build instead."
           '';
         };
 
