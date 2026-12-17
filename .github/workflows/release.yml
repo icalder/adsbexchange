@@ -20,7 +20,7 @@ jobs:
       - name: Install dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y debootstrap systemd-container whiptail qemu-user-static
+          sudo apt-get install -y debootstrap systemd-container whiptail qemu-user-binfmt
 
       - name: Build rootfs
         run: |
